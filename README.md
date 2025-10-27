@@ -39,3 +39,8 @@ verssion 2.8.13
 <img width="959" height="502" alt="TP614" src="https://github.com/user-attachments/assets/1fb8625f-8c87-4fd9-b640-af1aa8bb281e" />
 
  <img width="959" height="498" alt="TP615" src="https://github.com/user-attachments/assets/370d3aa4-e2c3-4434-9d3e-32bb8865eb05" />
+
+ <img width="1901" height="949" alt="image" src="https://github.com/user-attachments/assets/36d982d5-a58c-4c1e-8415-8415aa147b3b" />
+
+<img width="1914" height="955" alt="image" src="https://github.com/user-attachments/assets/0267abfe-8f04-4dbc-900c-1c8f442bbb58" />
+
